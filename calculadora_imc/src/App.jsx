@@ -115,7 +115,7 @@ export default function App() {
                 <td className="border border-gray-300 px-4 py-2">40 ou mais</td>
                 <td className="border border-gray-300 px-4 py-2">Obesidade mórbida</td>
                 <td className="border border-gray-300 px-4 py-2">
-                  Risco extremamente alto e grave para diversas comorbidades.
+                  Risco extremamente alto e grave para diversas comorbidades
                 </td>
               </tr>
             </tbody>
